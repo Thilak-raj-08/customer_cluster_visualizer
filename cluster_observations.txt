@@ -1,0 +1,21 @@
+Customer Cluster Observation Report
+========================================
+
+Cluster 0
+Customer count: 63
+Average annual income: 67306.92
+Average spending score: 21.87
+Observation: Lower-income customers with lower spending.
+
+Cluster 1
+Customer count: 84
+Average annual income: 123973.82
+Average spending score: 54.96
+Observation: Higher-income customers with higher spending.
+
+Cluster 2
+Customer count: 53
+Average annual income: 48906.83
+Average spending score: 79.36
+Observation: Lower-income customers with higher spending.
+
